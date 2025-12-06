@@ -1,0 +1,158 @@
+/* --- IRANYekanX Font Faces --- */
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-UltraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-DemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-ExtraBlack.ttf') format('truetype');
+  font-weight: 950;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  src: url('/fonts/IRANYekanX-Heavy.ttf') format('truetype');
+  font-weight: 1000;
+  font-display: swap;
+}
+  
+  /* --- Comfortaa Font Faces --- */
+  @font-face {
+    font-family: "Comfortaa";
+    src: url("/landing-generator/fonts/Comfortaa-Light.ttf") format("truetype");
+    font-weight: 300;
+  }
+  @font-face {
+    font-family: "Comfortaa";
+    src: url("/landing-generator/fonts/Comfortaa-Regular.ttf") format("truetype");
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: "Comfortaa";
+    src: url("/landing-generator/fonts/Comfortaa-Medium.ttf") format("truetype");
+    font-weight: 500;
+  }
+  @font-face {
+    font-family: "Comfortaa";
+    src: url("/landing-generator/fonts/Comfortaa-ExtraBold.ttf") format("truetype");
+    font-weight: 800;
+  }
+  
+  /* --- Roboto Font Faces --- */
+  @font-face {
+    font-family: "Roboto";
+    src: url("/landing-generator/fonts/Roboto-Thin.ttf") format("truetype");
+    font-weight: 100;
+  }
+  @font-face {
+    font-family: "Roboto";
+    src: url("/landing-generator/fonts/Roboto-Light.ttf") format("truetype");
+    font-weight: 300;
+  }
+  @font-face {
+    font-family: "Roboto";
+    src: url("/landing-generator/fonts/Roboto-Regular.ttf") format("truetype");
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: "Roboto";
+    src: url("/landing-generator/fonts/Roboto-Medium.ttf") format("truetype");
+    font-weight: 500;
+  }
+  @font-face {
+    font-family: "Roboto";
+    src: url("/landing-generator/fonts/Roboto-Bold.ttf") format("truetype");
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: "Roboto";
+    src: url("/landing-generator/fonts/Roboto-Black.ttf") format("truetype");
+    font-weight: 900;
+  }
+  
+  /* --- Truncate Utilities --- */
+  .truncate-4,
+  .truncate-3,
+  .truncate-2 {
+    padding: 0 !important;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: fit-content;
+  }
+  
+  .truncate-2 {
+    -webkit-line-clamp: 2;
+  }
+  .truncate-3 {
+    -webkit-line-clamp: 3;
+  }
+  .truncate-4 {
+    -webkit-line-clamp: 4;
+  }
+  
+  /* --- Responsive HTML Font Size --- */
+  html {
+    font-size: 100% !important;
+  }
+  
+  @media (max-width: 640px) {
+    html {
+      font-size: 85% !important;
+    }
+  }
+  *,
+*::before,
+*::after {
+  font-family: "IRANYekanX", sans-serif !important;
+}

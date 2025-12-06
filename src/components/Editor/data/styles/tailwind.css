@@ -1,0 +1,15 @@
+
+@config "./tailwind.landing.config.ts";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import '../../../../styles/font.css'; 
+* {
+    direction:rtl;
+}
+.container {
+  max-width: 1600px;
+  width: 95%;
+}
+
